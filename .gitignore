@@ -13,9 +13,16 @@ venv/
 # Jupyter
 .ipynb_checkpoints/
 
-# Model checkpoints
+# Model checkpoints / trained artifacts
 models/
 checkpoints/
+saved_model/
+saved_model_fewshot/
+outputs/
+outputs_fewshot/
+
+# Reports (generated plots + metrics JSON)
+reports/
 
 # Logs
 logs/
