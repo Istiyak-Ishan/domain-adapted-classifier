@@ -1,0 +1,32 @@
+{
+    "Zero-Shot": {
+        "accuracy": 0.7,
+        "precision": 0.647239263803681,
+        "recall": 0.8577235772357723,
+        "f1": 0.7377622377622378,
+        "avg_latency_ms": 6.7648389998066705,
+        "throughput_samples_per_sec": 147.82317805768602,
+        "total_time_sec": 3.3824194999033352,
+        "num_samples": 500
+    },
+    "Few-Shot": {
+        "accuracy": 0.844,
+        "precision": 0.8589743589743589,
+        "recall": 0.8170731707317073,
+        "f1": 0.8374999999999999,
+        "avg_latency_ms": 5.9772474001511,
+        "throughput_samples_per_sec": 167.30108912251495,
+        "total_time_sec": 2.98862370007555,
+        "num_samples": 500
+    },
+    "Fine-Tuned": {
+        "accuracy": 0.892,
+        "precision": 0.8779527559055118,
+        "recall": 0.9065040650406504,
+        "f1": 0.8919999999999999,
+        "avg_latency_ms": 5.489657600177452,
+        "throughput_samples_per_sec": 182.16072346072644,
+        "total_time_sec": 2.744828800088726,
+        "num_samples": 500
+    }
+}

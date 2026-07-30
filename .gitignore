@@ -21,9 +21,6 @@ saved_model_fewshot/
 outputs/
 outputs_fewshot/
 
-# Reports (generated plots + metrics JSON)
-reports/
-
 # Logs
 logs/
 *.log
